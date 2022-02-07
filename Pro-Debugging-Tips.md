@@ -1,0 +1,2 @@
+1. Enable [https://github.com/EverestAPI/Resources/wiki/Debug-Mode](Everest's Debug Mode). This allows access to a few debug options, the most important of which is CTRL+F5. CTRL+F5 reloads your python script ([https://github.com/GDACollab/ProgrammingPlaysCeleste/wiki/Setting-up-Input-Divisions-(Divisions.ini)](assuming your .ini file is configured correctly)) if you've made any changes, and allows you to quickly test a level that your code is stuck on over and over.
+2. If you want to restart a level from scratch and reload your script, press Ctrl+F10.
