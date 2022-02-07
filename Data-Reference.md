@@ -4,7 +4,7 @@ Of important note, the way Celeste stores coordinates is... unique. In terms of 
 up. So a y-value of -100 is higher up on the screen than a y-value of 0. Just something to keep in mind:
 
 * time: A float that represents the in-game time.
-* Player: This is a dictionary that stores information about the player.
+* player: This is a dictionary that stores information about the player.
   * position: An array of length 2 that stores the [X position, Y position] of the player.
   * size: An array of length 2 that stores the [Hitbox width, Hitbox height] of the player.
   * speed: An array of length 2 that stores the [X speed, Y speed] of the player.
