@@ -20,6 +20,7 @@ up. So a y-value of -100 is higher up on the screen than a y-value of 0. Just so
   "time": float, //Represents the in-game time.
 
   "player": { //Dictionary that stores information about the player.
+
     "position": float[2], // Stores the [X position, Y position] of the player.
 
     "size": float[2], //Stores the [Hitbox width, Hitbox height] of the player.
