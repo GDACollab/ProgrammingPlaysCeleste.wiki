@@ -2,7 +2,9 @@ Alright, you've installed the mod. Let's make a script.
 
 First, go to the `ProgrammingPlaysCeleste/code` folder.
 
-Next, you're going to want to pick a folder that your code will be stored in. On install, there are two folders: head, and feet. I'm going to pick head because it controls Left, Right, Jump, and Climb controls. But you can pick whatever you want.
+Next, you're going to want to pick a folder that your code will be stored in. On install, there are two folders: head, and feet. These are purely arbitrary divisions, and each folder in the `code` folder is divided according to the `divisions.ini` file. 
+
+For now, all we care about is that head controls the player's Left, Right, Jump, and Climb controls. Feet controls Up, Down, Jump, and Dash controls. I'm going to pick head, but you can pick whatever you want.
 
 So, create a python script in your chosen folder. I've made `ProgrammingPlaysCeleste/code/head/samplescript.py`
 
