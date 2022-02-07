@@ -1,3 +1,15 @@
+## Allowed Inputs
+These are all of the allowed inputs that the mod will accept from python scripts:
+
+* "U" - Up
+* "D" - Down
+* "L" - Left 
+* "R" - Right
+* "J" - Jump
+* "C" - Climb
+* "X" - Dash
+
+## The Dictionary
 This is a breakdown of all the data dictionary passed to script.
 
 Of important note, the way Celeste stores coordinates is... unique. In terms of in-game units, lesser Y values are actually further
