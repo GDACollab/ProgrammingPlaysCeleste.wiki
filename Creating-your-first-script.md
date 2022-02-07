@@ -7,23 +7,23 @@ Next, you're going to want to pick a folder that your code will be stored in. On
 So, create a python script in your chosen folder. I've made ProgrammingPlaysCeleste/code/head/samplescript.py
 
 Next, go to ProgrammingPlaysCeleste/divisions.ini and open that up. Set 
-```
+```ini
 head = Random
 feet = Random
 ```
 to instead be
-```
+```ini
 head = YourScriptName.py
 ```
 or
-```
+```ini
 feet = YourScriptName.py
-```
+```ini
 depending on the folder where you placed your script.
 
 Here's what my .ini file looks like:
 
-```
+```ini
 [Input Divisions] ;Add division-NUMBER to create a comma separated list of input divisions and division-NUMBER-name to give the name of the folder to use.
 division-1 = Left,Right,Jump,Climb
 division-1-name = head
