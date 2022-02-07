@@ -1,7 +1,7 @@
 The divisions.ini file is a way of divvying up allowed script inputs to different folders.
 
 Here's what the division.ini file looks like:
-```
+```ini
 [Input Divisions] ;Add division-NUMBER to create a comma separated list of input divisions and division-NUMBER-name to give the name of the folder to use.
 division-1 = Left,Right,Jump,Climb
 division-1-name = head
@@ -17,7 +17,7 @@ get-all-script-combos = false
 
 ## Input Divisions
 The [Input Divisions] category lists all of the possible input divisions and their folder names. You can add more input divisions by writing
-```
+```ini
 division-NUMBER = comma,separated,input,list (Left,Right,Up,Down,Jump,Climb,Dash)
 division-NUMBER-name = FolderName
 ```
