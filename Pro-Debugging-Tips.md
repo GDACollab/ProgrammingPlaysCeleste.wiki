@@ -1,4 +1,5 @@
 1. Enable [Everest's Debug Mode](https://github.com/EverestAPI/Resources/wiki/Debug-Mode). This allows access to a few debug options, the most important of which is CTRL+F5. CTRL+F5 reloads your python script [(assuming your .ini file is set up correctly)](https://github.com/GDACollab/ProgrammingPlaysCeleste/wiki/Setting-up-Input-Divisions-(Divisions.ini)) if you've made any changes, and allows you to quickly test a level that your code is stuck on over and over.
-2. If you want to restart a level from scratch and reload your script, press Ctrl+F10.
-3. Use the debug_log function passed to every python script! The python console will print out every statement that debug_print makes.
-4. If your game is freezing up, you can close the python console, and it will resume. Your scripts will lose python input, so you'll have to restart the game (using CTRL+F5 or CTRL+F10 if you want to be quick about it) to regain control.
+2. In Debug Mode, you can use tilde to see data in real time. Click on objects to see their realtime coordinates!
+3. If you want to restart a level from scratch and reload your script, press Ctrl+F10 (this doesn't require Debug Mode enabled, it comes with ProgrammingPlaysCeleste by default).
+4. Use the debug_log function passed to every python script! The python console will print out every statement that debug_print makes.
+5. If your game is freezing up, you can close the python console, and it will resume. Your scripts will lose python input, so you'll have to restart the game (using CTRL+F5 or CTRL+F10 if you want to be quick about it) to regain control.
