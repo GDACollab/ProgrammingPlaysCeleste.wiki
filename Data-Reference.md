@@ -88,7 +88,8 @@ up. So a y-value of -100 is higher up on the screen than a y-value of 0. Just so
 
     }, ...],
 
-    "hazards": [{ //Stores hazard data. Hazards are objects that will kill you on collision. Each dictionary is as follows:
+    "hazards": [{ // Stores hazard data. Hazards are objects that will kill you on collision.
+                  // Each dictionary is as follows:
       
       "position": float[2], //Stores the [X position, Y position] of the hazard.
 
@@ -106,7 +107,8 @@ up. So a y-value of -100 is higher up on the screen than a y-value of 0. Just so
 
       "type": string, //Stores the type of the entity.
 
-      "winged": bool //Only exists if the type of the entity is a Strawberry, that indicates if the Strawberry has wings.
+      "winged": bool // Only exists if the type of the entity is a Strawberry,
+                     // that indicates if the Strawberry has wings.
 
     }]
   }
