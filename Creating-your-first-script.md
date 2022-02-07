@@ -1,12 +1,12 @@
 Alright, you've installed the mod. Let's make a script.
 
-First, go to the ProgrammingPlaysCeleste/code folder.
+First, go to the `ProgrammingPlaysCeleste/code` folder.
 
 Next, you're going to want to pick a folder that your code will be stored in. On install, there are two folders: head, and feet. I'm going to pick head because it controls Left, Right, Jump, and Climb controls. But you can pick whatever you want.
 
-So, create a python script in your chosen folder. I've made ProgrammingPlaysCeleste/code/head/samplescript.py
+So, create a python script in your chosen folder. I've made `ProgrammingPlaysCeleste/code/head/samplescript.py`
 
-Next, go to ProgrammingPlaysCeleste/divisions.ini and open that up. Set 
+Next, go to `ProgrammingPlaysCeleste/divisions.ini` and open that up. Set 
 ```ini
 head = Random
 feet = Random
@@ -21,7 +21,7 @@ feet = YourScriptName.py
 ```
 depending on the folder where you placed your script.
 
-Here's what my .ini file looks like:
+Here's what my `.ini` file looks like:
 
 ```ini
 [Input Divisions] ;Add division-NUMBER to create a comma separated list of input divisions and division-NUMBER-name to give the name of the folder to use.
@@ -50,7 +50,7 @@ Okay, now run Everest!
 
 If everything was set up, you'll notice that two windows pop up: One is python, the other is Celeste. When you actually start a level (like the intro or Forsaken City), you'll see the python printing text and the player moving to the right (and climbing any surfaces it touches). Congrats! Your script is set up!
 
-The way this works is that the main.py file will load your python script according to the .ini file that we just modified. It will call your script's update function (every script should have one!) once per frame, and pass in a dictionary (the data parameter) and a printing function for you to use. It expects you to return a string, that has all the inputs you want to provide. Here are some possible inputs (your ability to use these will differ based on what folder your script is in):
+The way this works is that the `main.py` file will load your python script according to the `.ini` file that we just modified. It will call your script's update function (every script should have one!) once per frame, and pass in a dictionary (the data parameter) and a printing function for you to use. It expects you to return a string, that has all the inputs you want to provide. Here are some possible inputs (your ability to use these will differ based on what folder your script is in):
 
 * "U" - Up
 * "D" - Down
