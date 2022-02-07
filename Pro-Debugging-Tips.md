@@ -3,4 +3,4 @@
 3. If you want to restart a level from scratch and reload your script, press Ctrl+F10 (this doesn't require Debug Mode enabled, it comes with ProgrammingPlaysCeleste by default).
 4. Use the debug_log function passed to every python script! The python console will print out every statement that debug_print makes.
 5. If your game is freezing up, you can close the python console and it will resume. Your python scripts will close, so you'll have to restart the game (using CTRL+F5 or CTRL+F10 if you want to be quick about it) to regain control.
-6. If you're experiencing some issues with the python window crashing, you can also test out your scripts outside of Celeste by running `python main.py` in the `Mods/ProgrammingPlaysCeleste` folder. You'll have to provide your own inputs, though.
+6. If you're experiencing some issues with the python window crashing, you can also test out your scripts outside of Celeste by running `python main.py` in a terminal in the `Mods/ProgrammingPlaysCeleste` folder. You'll have to provide your own inputs, though.
