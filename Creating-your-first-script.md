@@ -18,7 +18,7 @@ head = YourScriptName.py
 or
 ```ini
 feet = YourScriptName.py
-```ini
+```
 depending on the folder where you placed your script.
 
 Here's what my .ini file looks like:
