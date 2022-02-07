@@ -39,7 +39,7 @@ get-all-script-combos = false
 
 Alright, now that we've configured Celeste to use our script every time, let's actually write some code!
 
-Here's what I have for samplescript.py:
+Here's what I have for `samplescript.py`:
 ```python
 def update(data, debug_print):
     debug_print(data)
