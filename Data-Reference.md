@@ -15,7 +15,7 @@ This is a breakdown of all the data dictionary passed to script.
 Of important note, the way Celeste stores coordinates is... unique. In terms of in-game units, lesser Y values are actually further
 up. So a y-value of -100 is higher up on the screen than a y-value of 0. 
 
-The positions provided should also all be centered, with maybe a few exceptions. I'd check in [debug mode](https://github.com/GDACollab/ProgrammingPlaysCeleste/wiki/Pro-Debugging-Tips) just to be sure what positions are and aren't centered.
+The positions provided should also all be centered. I'd check in [debug mode](https://github.com/GDACollab/ProgrammingPlaysCeleste/wiki/Pro-Debugging-Tips) if you want to be sure what positions are and aren't centered.
 
 Here's the actual layout of the dictionary:
 
