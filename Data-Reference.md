@@ -13,7 +13,11 @@ These are all of the allowed inputs that the mod will accept from python scripts
 This is a breakdown of all the data dictionary passed to script.
 
 Of important note, the way Celeste stores coordinates is... unique. In terms of in-game units, lesser Y values are actually further
-up. So a y-value of -100 is higher up on the screen than a y-value of 0. Just something to keep in mind:
+up. So a y-value of -100 is higher up on the screen than a y-value of 0. 
+
+The positions provided should also all be centered, with maybe a few exceptions. I'd check in [debug mode](https://github.com/GDACollab/ProgrammingPlaysCeleste/wiki/Pro-Debugging-Tips) just to be sure what positions are and aren't centered.
+
+Here's the actual layout of the dictionary:
 
 ```javascript
 {
@@ -72,7 +76,12 @@ up. So a y-value of -100 is higher up on the screen than a y-value of 0. Just so
     "goal": float[2], //Stores the [X position, Y position] for where ProgrammingPlaysCeleste thinks 
                       // the transition to the next screen is, and thus, where it thinks you want to go.
                       // This only works in the Forsaken City level and is also probably entirely optional
-                      // if you're clever enough. I recommend using it, though.
+                      // if you're clever enough. I recommend using it, though. Will be [0, 0] if ProgrammingPlaysCeleste
+                      // cannot create a goal. Will be set to "end" if you're at the last screen of Forsaken City.
+
+    "end": float[2], // Stores the [X position, Y position] for where ProgrammingPlaysCeleste thinks
+                     // the end of the chapter is, in coordinates. This should work on all levels.
+                     // Will be set to 0 if ProgrammingPlaysCeleste cannot find the end screen.
 
     "platforms": [{ // Stores platform data. Platforms are different from solids in that 
                     // they can move or be one way. Each dictionary is as follows:
